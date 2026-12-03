@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Academic and research profile of Dr. Shankar P, Assistant Professor of Mathematics at Cochin University of Science and Technology.">
+<title>Dr. Shankar P | Mathematics & Research</title>
+<style>
+:root{
+  --navy:#10233f;--navy2:#17365d;--blue:#2864a8;--cyan:#55b8c8;
+  --ink:#182538;--muted:#617086;--paper:#f5f7fb;--white:#fff;
+  --line:#e2e8f0;--soft:#edf3fa;--gold:#c58b32;
+  --shadow:0 16px 45px rgba(16,35,63,.09);--radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.brand-mark{width:39px;height:39px;border-radius:12px;background:linear-gradient(145deg,var(--navy),var(--blue));display:grid;place-items:center;color:white;font-family:Georgia,serif;font-size:22px}
+nav{display:flex;align-items:center;gap:23px}
+nav a{font-size:.88rem;font-weight:650;color:#526177;transition:.2s}
+nav a:hover,nav a.active{color:var(--blue)}
+.menu-btn{display:none;border:1px solid var(--line);background:white;border-radius:10px;padding:8px 11px;color:var(--navy)}
+.hero{background:radial-gradient(circle at 82% 20%,rgba(85,184,200,.18),transparent 25%),linear-gradient(120deg,#10233f 0%,#17365d 65%,#1d5275 100%);color:white;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(255,255,255,.10);border-radius:50%;right:-110px;bottom:-250px;box-shadow:0 0 0 38px rgba(255,255,255,.025),0 0 0 78px rgba(255,255,255,.02)}
+.hero-inner{min-height:470px;display:grid;grid-template-columns:1.45fr .75fr;align-items:center;gap:55px;padding:65px 0;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#a9e5ec;text-transform:uppercase;letter-spacing:.14em;font-size:.74rem;font-weight:800}
+.eyebrow:before{content:"";width:25px;height:2px;background:var(--cyan)}
+h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.045em;font-size:clamp(2.7rem,6vw,4.7rem);line-height:1.05;margin:18px 0}
+.hero h1 span{color:#8dd7e1}
+.role{font-size:1.1rem;color:#d5e2f0;margin:0 0 5px;font-weight:650}
+.affiliation{color:#b9cadd;margin:0;max-width:620px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:10px;font-weight:750;font-size:.9rem;transition:.2s;border:1px solid transparent}
+.btn:hover{transform:translateY(-2px)}
+.btn-light{background:white;color:var(--navy)}
+.btn-outline{border-color:rgba(255,255,255,.38);color:white;background:rgba(255,255,255,.06)}
+.profile-art{justify-self:end;width:min(290px,100%);aspect-ratio:1;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;position:relative;background:radial-gradient(circle,rgba(85,184,200,.16),rgba(255,255,255,.025) 65%);box-shadow:0 0 0 18px rgba(255,255,255,.025),0 0 0 38px rgba(255,255,255,.018)}
+.math-symbol{font-family:Georgia,serif;font-size:7rem;color:#d4f4f5;line-height:1}
+.orbit{position:absolute;width:13px;height:13px;border-radius:50%;background:var(--gold);top:35px;right:47px;box-shadow:0 0 22px rgba(197,139,50,.7)}
+.orbit.two{width:8px;height:8px;top:auto;right:auto;bottom:44px;left:25px;background:#8dd7e1}
+.section{padding:76px 0}
+.section.white{background:white}
+.section-head{margin-bottom:28px;max-width:700px}
+.kicker{font-size:.74rem;letter-spacing:.15em;text-transform:uppercase;color:var(--blue);font-weight:850}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,4vw,2.7rem);line-height:1.15;font-weight:500;letter-spacing:-.03em;color:var(--navy);margin:8px 0 12px}
+.section-head p{margin:0;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:stretch}
+.about-copy,.fact-card,.research-card,.pub-card,.contact-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:25px;box-shadow:var(--shadow)}
+.about-copy p{margin:0 0 14px;color:#536176}
+.about-copy p:last-child{margin-bottom:0}
+.fact-card{background:linear-gradient(145deg,#f4f8fc,#eaf2f9);box-shadow:none}
+.fact{padding:12px 0;border-bottom:1px solid #dbe5ef}
+.fact:last-child{border:0}
+.fact small{display:block;text-transform:uppercase;letter-spacing:.1em;font-weight:800;font-size:.68rem;color:#728198}
+.fact strong{display:block;color:var(--navy);margin-top:3px}
+.award{margin-top:18px;padding:15px 16px;border-radius:13px;background:#fff8e9;border:1px solid #f1dfb8;display:flex;gap:12px;align-items:center}
+.award-icon{font-size:1.55rem}
+.award strong{display:block;color:#79531d;font-size:.9rem}
+.award span{font-size:.8rem;color:#92713e}
+.research-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.research-card{box-shadow:none;transition:.22s;position:relative;overflow:hidden}
+.research-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d9ec}
+.card-no{font-family:Georgia,serif;font-size:2.1rem;color:#c6d7e9;line-height:1}
+.research-card h3{color:var(--navy);font-size:1.05rem;margin:12px 0 8px}
+.research-card p{font-size:.88rem;color:var(--muted);margin:0}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
+.tag{font-size:.72rem;font-weight:750;color:#315d8c;background:#edf4fb;border-radius:99px;padding:5px 9px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:17px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{border:1px solid var(--line);background:white;color:#5c6b80;padding:7px 12px;border-radius:99px;font-size:.8rem;font-weight:750;cursor:pointer}
+.filter.active,.filter:hover{background:var(--navy);border-color:var(--navy);color:white}
+.pub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.pub-card{box-shadow:none;padding:21px}
+.pub-type{font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;color:var(--blue);font-weight:850}
+.pub-card h3{font-size:1rem;line-height:1.45;color:var(--navy);margin:8px 0}
+.pub-card p{font-size:.84rem;color:var(--muted);margin:0}
+.pub-placeholder{border:1px dashed #b9c9da;background:#f9fbfd;box-shadow:none}
+.pub-placeholder h3{font-family:Georgia,serif;font-size:1.3rem;font-weight:500}
+.note{font-size:.78rem;color:#78869a;margin-top:14px}
+.timeline{border-left:2px solid #dbe6f1;margin:20px 0 0 9px;padding-left:24px}
+.timeline-item{position:relative;padding:0 0 23px}
+.timeline-item:before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--blue);left:-31px;top:7px;box-shadow:0 0 0 4px #e8f0f8}
+.timeline-item strong{color:var(--navy)}
+.timeline-item p{margin:3px 0 0;color:var(--muted);font-size:.9rem}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contact-card{box-shadow:none}
+.contact-card p{color:var(--muted);margin:6px 0 0}
+.contact-link{display:inline-block;margin-top:15px;color:var(--blue);font-weight:800;font-size:.9rem}
+.contact-placeholder{background:#f8fafc;border:1px dashed #c8d4e1}
+footer{background:#0d1e34;color:#aebdd0;padding:25px 0;font-size:.82rem}
+.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+footer strong{color:white}
+.back-top{position:fixed;right:20px;bottom:20px;width:43px;height:43px;border:0;border-radius:50%;background:var(--blue);color:white;font-size:1.2rem;box-shadow:0 8px 20px #10233f33;cursor:pointer;opacity:0;pointer-events:none;transition:.2s}
+.back-top.show{opacity:1;pointer-events:auto}
+@media(max-width:850px){
+ .hero-inner{grid-template-columns:1fr .5fr;gap:20px}.profile-art{width:210px}
+ .research-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:650px){
+ .wrap{width:min(100% - 28px,1160px)}.nav{height:64px}
+ .menu-btn{display:block}nav{display:none;position:absolute;left:0;right:0;top:64px;background:white;padding:14px 22px 18px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:13px}
+ nav.open{display:flex}
+ .hero-inner{grid-template-columns:1fr;min-height:auto;padding:55px 0}.profile-art{display:none}
+ .section{padding:58px 0}.about-grid,.contact-grid,.pub-grid{grid-template-columns:1fr}
+ .research-grid{grid-template-columns:1fr}
+}
+@media print{header,.hero-actions,.back-top,.filters{display:none!important}.hero{background:white;color:#111}.hero h1,.role,.affiliation{color:#111}.section{padding:25px 0}.about-copy,.fact-card,.research-card,.pub-card{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Go to home"><span class="brand-mark">∑</span><span>Shankar P.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#academic">Academic</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="eyebrow">Academic • Researcher • Mathematician</div>
+      <h1>Dr. Shankar <span>P.</span></h1>
+      <p class="role">Assistant Professor of Mathematics</p>
+      <p class="affiliation">Department of Mathematics<br>Cochin University of Science and Technology (CUSAT), Kochi, Kerala, India</p>
+      <div class="hero-actions">
+        <a class="btn btn-light" href="#research">Explore my research ↓</a>
+        <a class="btn btn-outline" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="profile-art" aria-label="Mathematical sigma symbol illustration"><span class="math-symbol">∑</span><i class="orbit"></i><i class="orbit two"></i></div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">Profile</span><h2>About me</h2><p>Mathematics, operator theory, and the structures that connect them.</p></div>
+    <div class="about-grid">
+      <article class="about-copy">
+        <p>I am an Assistant Professor in the Department of Mathematics at Cochin University of Science and Technology (CUSAT), Kochi, Kerala, India. My academic work is centred on functional analysis, operator theory, and operator algebras.</p>
+        <p>My research interests include operator systems, hyperrigidity, boundary representations, numerical ranges, Berezin transforms, and composition operators on function spaces. I am interested in understanding structural properties of operators and their connections with broader themes in modern analysis.</p>
+        <p>This website is a space to share my research interests, academic activities, publications, and resources for students and collaborators.</p>
+      </article>
+      <aside class="fact-card">
+        <div class="fact"><small>Position</small><strong>Assistant Professor</strong></div>
+        <div class="fact"><small>Institution</small><strong>Cochin University of Science and Technology</strong></div>
+        <div class="fact"><small>Department</small><strong>Mathematics</strong></div>
+        <div class="fact"><small>Location</small><strong>Kochi, Kerala, India</strong></div>
+        <div class="award"><span class="award-icon">🏅</span><div><strong>Kerala State Young Scientist Award 2025</strong><span>Recognition in scientific research</span></div></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section white" id="research">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">Research directions</span><h2>Research interests</h2><p>Selected themes in functional analysis and operator theory.</p></div>
+    <div class="research-grid">
+      <article class="research-card"><div class="card-no">01</div><h3>Operator Systems & Hyperrigidity</h3><p>Unique extension properties of completely positive maps, hyperrigidity, and tensor products of operator systems.</p><div class="tags"><span class="tag">Operator systems</span><span class="tag">UEP</span><span class="tag">C*-algebras</span></div></article>
+      <article class="research-card"><div class="card-no">02</div><h3>Boundary Representations</h3><p>Boundary and weak boundary representations, irreducible representations, and their role in non-commutative analysis.</p><div class="tags"><span class="tag">Representations</span><span class="tag">Non-commutative analysis</span></div></article>
+      <article class="research-card"><div class="card-no">03</div><h3>Numerical Range & Berezin Transform</h3><p>Convexity and geometric properties of numerical ranges, Berezin ranges, and operator-theoretic analogues.</p><div class="tags"><span class="tag">Numerical range</span><span class="tag">Berezin transform</span></div></article>
+      <article class="research-card"><div class="card-no">04</div><h3>Composition Operators</h3><p>Composition operators on Hardy spaces, invariant subspaces, eigenfunctions, and related questions in function spaces.</p><div class="tags"><span class="tag">Hardy spaces</span><span class="tag">Invariant subspaces</span></div></article>
+      <article class="research-card"><div class="card-no">05</div><h3>Operator Theory</h3><p>Structural questions concerning bounded linear operators, contractions, model operators, and operator algebras.</p><div class="tags"><span class="tag">Functional analysis</span><span class="tag">Operator algebras</span></div></article>
+      <article class="research-card"><div class="card-no">06</div><h3>Function Spaces</h3><p>Operator-theoretic problems on reproducing kernel Hilbert spaces and classical spaces of analytic functions.</p><div class="tags"><span class="tag">RKHS</span><span class="tag">Hilbert spaces</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="publications">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">Scholarly work</span><h2>Publications & preprints</h2><p>A selected-publications area. Add verified bibliographic details and links to the cards below.</p></div>
+    <div class="toolbar">
+      <div class="filters" aria-label="Publication filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="article">Articles</button>
+        <button class="filter" data-filter="preprint">Preprints</button>
+        <button class="filter" data-filter="other">Other work</button>
+      </div>
+    </div>
+    <div class="pub-grid" id="publicationGrid">
+      <article class="pub-card pub-placeholder" data-kind="article"><span class="pub-type">Research article</span><h3>Add publication title</h3><p>Author names · Journal · Volume, pages · Year</p><p class="note">Replace this card with a verified publication and DOI or journal link.</p></article>
+      <article class="pub-card pub-placeholder" data-kind="preprint"><span class="pub-type">Preprint</span><h3>Add preprint title</h3><p>Author names · Repository · Year</p><p class="note">Add an arXiv, institutional repository, or manuscript link.</p></article>
+      <article class="pub-card pub-placeholder" data-kind="article"><span class="pub-type">Research article</span><h3>Add another publication</h3><p>Author names · Journal · Volume, pages · Year</p><p class="note">Include the final published version where available.</p></article>
+      <article class="pub-card pub-placeholder" data-kind="other"><span class="pub-type">Academic contribution</span><h3>Add book chapter, proceedings, or invited contribution</h3><p>Publication details · Year</p><p class="note">Use this card for other scholarly contributions.</p></article>
+    </div>
+    <p class="note">For an accurate publication list, connect these entries to your verified Google Scholar, ORCID, or institutional profile.</p>
+  </div>
+</section>
+
+<section class="section white" id="academic">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">Teaching & academic life</span><h2>Academic activities</h2><p>Teaching, research supervision, collaboration, and the mathematical community.</p></div>
+    <div class="about-grid">
+      <article class="about-copy">
+        <h3 style="color:var(--navy);margin-top:0">Teaching</h3>
+        <p>Teaching and mentoring in mathematics, with interests spanning linear algebra, functional analysis, and operator theory. The aim is to connect rigorous mathematical ideas with examples, intuition, and problem-solving.</p>
+        <h3 style="color:var(--navy)">Research supervision</h3>
+        <p>Interested in guiding students in functional analysis and operator theory, including topics related to operator systems, reproducing kernel Hilbert spaces, numerical ranges, and composition operators.</p>
+      </article>
+      <article class="about-copy">
+        <h3 style="color:var(--navy);margin-top:0">Topics for students</h3>
+        <div class="timeline">
+          <div class="timeline-item"><strong>Functional Analysis</strong><p>Banach spaces, Hilbert spaces, bounded operators, and spectral theory.</p></div>
+          <div class="timeline-item"><strong>Operator Theory</strong><p>Contractions, numerical ranges, invariant subspaces, and model operators.</p></div>
+          <div class="timeline-item"><strong>Operator Algebras</strong><p>C*-algebras, completely positive maps, and operator systems.</p></div>
+          <div class="timeline-item"><strong>Analytic Function Spaces</strong><p>Hardy spaces, reproducing kernels, and composition operators.</p></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">Connect</span><h2>Contact & academic profiles</h2><p>For research discussions, academic enquiries, and potential collaborations.</p></div>
+    <div class="contact-grid">
+      <article class="contact-card">
+        <span class="kicker">Institutional address</span>
+        <h3 style="color:var(--navy);margin:8px 0">Department of Mathematics</h3>
+        <p>Cochin University of Science and Technology (CUSAT)<br>Kochi, Kerala, India</p>
+        <p class="note">Add your official university email address here before publishing.</p>
+        <a class="contact-link" href="https://www.cusat.ac.in/" target="_blank" rel="noopener">CUSAT website ↗</a>
+      </article>
+      <article class="contact-card contact-placeholder">
+        <span class="kicker">Research profiles</span>
+        <h3 style="color:var(--navy);margin:8px 0">Find my scholarly work</h3>
+        <p>Add your verified profile URLs so visitors can access your publications and citation record.</p>
+        <p class="note">Suggested links: Google Scholar · ORCID · ResearchGate · MathSciNet</p>
+        <a class="contact-link" href="https://orcid.org/" target="_blank" rel="noopener">ORCID ↗</a>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner"><span>© <span id="year"></span> <strong>Dr. Shankar P.</strong> · Academic & Research Profile</span><span>Mathematics · CUSAT · Kochi, India</span></div>
+</footer>
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script>
+const menuBtn=document.getElementById('menuBtn');
+const nav=document.getElementById('mainNav');
+menuBtn.addEventListener('click',()=>{
+  const opened=nav.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded',String(opened));
+});
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+  nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');
+}));
+
+// Filter the publication cards by type.
+document.querySelectorAll('.filter').forEach(button=>{
+  button.addEventListener('click',()=>{
+    document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+    button.classList.add('active');
+    const filter=button.dataset.filter;
+    document.querySelectorAll('#publicationGrid [data-kind]').forEach(card=>{
+      card.hidden=filter!=='all' && card.dataset.kind!==filter;
+    });
+  });
+});
+
+// Back-to-top control and current year.
+const backTop=document.getElementById('backTop');
+window.addEventListener('scroll',()=>backTop.classList.toggle('show',window.scrollY>450));
+backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+document.getElementById('year').textContent=new Date().getFullYear();
+
+// Highlight the navigation item for the section currently in view.
+const sections=document.querySelectorAll('main section[id]');
+const links=document.querySelectorAll('#mainNav a');
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      links.forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id));
+    }
+  });
+},{rootMargin:'-25% 0px -65% 0px'});
+sections.forEach(section=>observer.observe(section));
+</script>
+</body>
+</html>
